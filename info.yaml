@@ -25,20 +25,20 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
-  ui[3]: ""
-  ui[4]: ""
+  ui[0]: "en_out"
+  ui[1]: "cm_rst"
+  ui[2]: "en_copy"
+  ui[3]: "clkd"
+  ui[4]: "sel_clk"
   ui[5]: ""
   ui[6]: ""
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
+  uo[0]: "comp_out_dmy1"
+  uo[1]: "comp_out_dmy2"
+  uo[2]: "pwm_copy"
+  uo[3]: "atc_copy"
   uo[4]: ""
   uo[5]: ""
   uo[6]: ""
@@ -55,11 +55,11 @@ pinout:
   uio[7]: ""
 
   # Analog pins - make sure to also set "analog_pins" above, else the pins won't be connected
-  ua[0]: ""
-  ua[1]: ""
-  ua[2]: ""
-  ua[3]: ""
-  ua[4]: ""
+  ua[0]: "iref"
+  ua[1]: "vin"
+  ua[2]: "test"
+  ua[3]: "clk"
+  ua[4]: "out"
   ua[5]: ""
 
 # Do not change!
